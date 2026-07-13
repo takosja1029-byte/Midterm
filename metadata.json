@@ -1,0 +1,8 @@
+{
+  "name": "The Artisan Bakery",
+  "description": "A premium, professional e-commerce platform for gourmet bread, cakes, pastries, and drinks with online ordering, QR code payment, real-time tracking, and an admin analytics dashboard.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
